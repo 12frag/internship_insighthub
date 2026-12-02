@@ -1,0 +1,30 @@
+INSIGHTHUB — FINAL GO LIVE VERSION
+==================================
+
+FASTEST WAY TO RUN
+1. Extract this ZIP.
+2. Open the extracted folder in VS Code.
+3. Right-click the ROOT index.html file.
+4. Select “Open with Live Server”.
+
+Do not open frontend/dist or backend for the Go Live demo.
+The root index.html is the final working demonstration.
+
+DEMO ADMIN LOGIN
+Email: admin@insighthub.dev
+Password: Admin123!
+
+WORKING IN GO LIVE VERSION
+- Responsive homepage and mobile menu
+- InsightHub logo and browser favicon
+- Articles, details, search, category filter, sorting and pagination
+- User sign-in and sign-out demo
+- Admin dashboard
+- Create, edit, publish, draft and delete posts
+- View counters and dashboard statistics
+- Browser LocalStorage persistence
+- Offline packaged cover graphics
+
+FULL-STACK SOURCE
+The backend and frontend folders contain the React + Express + MongoDB version
+for architecture, APIs and production deployment requirements.
